@@ -1,0 +1,12 @@
+etapa,magnitud,valor,unidad,fuente
+A,Valor pico a pico de V(inp),2.001,V,.meas VppInp PP V(inp) FROM 1 TO 6
+A,Pico R en V(inp)-V(inm),1.098,mV,.meas Rpico MAX V(inp,inm) FROM 1 TO 6
+B,Vmax_ina,1.109,V,.meas Vmax_ina MAX V(ina) FROM 1 TO 6
+B,Pico de 1 kHz en el espectro de V(ina),-24.36,dB,FFT de V(ina)
+C,Vmax_out,1.012,V,.meas Vmax_out MAX V(out) FROM 1 TO 6
+C,Pico de 1 kHz en el espectro de V(out),-58.73,dB,FFT de V(out)
+C,Picos R en V(out),1.5; 2.5; 3.5; 4.5; 5.5,s,Tabla 5 del informe
+C,RR promedio,1,s,Tabla 6 del informe
+C,Frecuencia cardiaca medida,60,lpm,Tabla 6 del informe (asignada: 60 lpm)
+C,Atenuacion del ruido de 1 kHz entre ina y out,34.37,dB,-24.36 - (-58.73)
+C,Cociente Vmax_out/(Gd*1 mV),1.002,-,1.012 V / 1.010 V
